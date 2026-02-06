@@ -1,0 +1,11 @@
+【2026年1月 促銷活動日曆】
+
+- 2026-01-03（週六）｜週末限定：線上滿額95折｜promo_code=W1WEEKEND95｜scope=ONLINE_ONLY
+- 2026-01-04（週日）｜週末限定：門市第二件7折｜promo_code=W1STORE2ND70｜scope=OFFLINE_ONLY
+- 2026-01-10（週六）｜會員日：會員全館9折｜promo_code=W2MEMBER90｜scope=MEMBER_ONLY
+- 2026-01-12（週一）｜快閃：指定品類買二送一｜promo_code=W2B2G1｜scope=BOTH
+- 2026-01-17（週六）｜週末加碼：全站免運｜promo_code=W3FREESHIP｜scope=ONLINE_ONLY
+- 2026-01-19（週一）｜門市開運：折價券100元｜promo_code=W3STORE100｜scope=OFFLINE_ONLY
+- 2026-01-24（週六）｜年末特賣：全品類88折｜promo_code=W4SALE88｜scope=BOTH
+- 2026-01-26（週一）｜會員拉新：推薦好友各得點數｜promo_code=W4REFERRAL｜scope=MEMBER_ONLY
+- 2026-01-31（週六）｜結帳驚喜：滿1000折120｜promo_code=W5SAVE120｜scope=BOTH
